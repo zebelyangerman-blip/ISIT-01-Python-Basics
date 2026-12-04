@@ -1,0 +1,12 @@
+digraph Power {
+    graph [rankdir=TB, bgcolor="white", pad=0.22, nodesep=0.35, ranksep=0.42];
+    node [fontname="DejaVu Sans", fontsize=16, color="#35566e", penwidth=1.5,
+          fillcolor="#edf4f9", style="filled", margin="0.20,0.12"];
+    edge [color="#35566e", penwidth=1.5, arrowsize=0.8];
+    start [shape=oval, label="Начало"];
+    input [shape=parallelogram, label="Ввод целых n и m"];
+    calc [shape=box, label="result = n ** m"];
+    output [shape=parallelogram, label="Вывод result"];
+    finish [shape=oval, label="Конец"];
+    start -> input -> calc -> output -> finish;
+}

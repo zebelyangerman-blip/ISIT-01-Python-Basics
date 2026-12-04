@@ -1,0 +1,29 @@
+Python: 3.12.14
+Команда: python -m unittest discover -s tests -v
+
+test_builtin_names_are_not_keywords (test_module_01.FirstProgramsTests.test_builtin_names_are_not_keywords) ... ok
+test_empty_text_retries (test_module_01.FirstProgramsTests.test_empty_text_retries) ... ok
+test_greeting_latin_name (test_module_01.FirstProgramsTests.test_greeting_latin_name) ... ok
+test_greeting_russian_name (test_module_01.FirstProgramsTests.test_greeting_russian_name) ... ok
+test_original_syntax_empty_string (test_module_01.FirstProgramsTests.test_original_syntax_empty_string) ... ok
+test_original_syntax_program (test_module_01.FirstProgramsTests.test_original_syntax_program) ... ok
+test_product_example (test_module_01.FirstProgramsTests.test_product_example) ... ok
+test_product_negative (test_module_01.FirstProgramsTests.test_product_negative) ... ok
+test_product_zero (test_module_01.FirstProgramsTests.test_product_zero) ... ok
+test_read_int_retries (test_module_01.FirstProgramsTests.test_read_int_retries) ... ok
+test_word_spacing (test_module_01.FirstProgramsTests.test_word_spacing) ... ok
+test_input_eof (test_module_01.PowerTests.test_input_eof) ... ok
+test_invalid_power_cli (test_module_01.PowerTests.test_invalid_power_cli) ... ok
+test_negative_base_even (test_module_01.PowerTests.test_negative_base_even) ... ok
+test_negative_base_odd (test_module_01.PowerTests.test_negative_base_odd) ... ok
+test_negative_exponent (test_module_01.PowerTests.test_negative_exponent) ... ok
+test_positive (test_module_01.PowerTests.test_positive) ... ok
+test_python_zero_to_zero (test_module_01.PowerTests.test_python_zero_to_zero) ... ok
+test_undefined_operation (test_module_01.PowerTests.test_undefined_operation) ... ok
+test_zero_base (test_module_01.PowerTests.test_zero_base) ... ok
+test_zero_exponent (test_module_01.PowerTests.test_zero_exponent) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.002s
+
+OK
