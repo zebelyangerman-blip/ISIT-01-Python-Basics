@@ -1,6 +1,6 @@
 # Практика 1.4. Настройка рабочего места
 
-**Статус:** подготовлена инструкция. Установка на компьютере студента не подтверждена. Выполните ветку для своей операционной системы; устанавливать обе ОС не требуется.
+**Проверка 2 декабря 2026 года.** На Windows 10 запущен Jupyter Notebook 7.6.5 на Python 3.13.17 в отдельном окружении. В браузере созданы папка `python_study` и [first_program.ipynb](python_study/first_program.ipynb). Ячейка выполнена в ядре Python 3, файл сохранён с выводом `Hello, world!`. Наличие IPython, ipykernel и Notebook подтверждено командой `python check_environment.py`. Anaconda Distribution и Navigator на компьютере отсутствуют. Ниже сохранён порядок установки Anaconda из задания.
 
 Основной порядок взят из `1.4._Практическое_задание.pdf`: установить Anaconda Distribution, открыть Jupyter, создать папку `python_study` и notebook Python 3. Вид кнопок может отличаться от старых иллюстраций преподавателя.
 
@@ -42,4 +42,4 @@ python check_environment.py
 - [Anaconda Navigator: запуск приложений и управление средой](https://www.anaconda.com/products/navigator).
 - [Jupyter: установка и запуск Notebook](https://jupyter.org/install).
 
-Эти ссылки дополняют порядок действий из задания; результат установки в данном проекте не заявляется.
+Эти ссылки дополняют порядок действий из задания.
